@@ -1,0 +1,260 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #fdfdfd;
+    }
+   .hero {
+      background-color: #fceec9;
+      border-radius: 20px;
+      padding: 150px 30px;
+      margin-bottom: 40px;
+      text-align: center;
+    
+    }
+    
+  
+    
+    .hero h1 {
+      font-weight: bold;
+    }
+    .hero img {
+      max-width: 100%;
+    }
+    .section-card {
+      padding: 40px 20px;
+      border-radius: 15px;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+     
+    .navbar-brand {
+      font-weight: bold;
+    }
+     body {
+      background-color: #f7f6f3;
+      font-family: Arial, sans-serif;
+      color: #1e3932;
+    }
+        .navbar {
+      background: #fff;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 22px;
+    }
+    .hero-section {
+      background: #fbeedc;
+      border-radius: 16px;
+      padding: 60px 30px;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .hero-section h2 {
+      font-weight: 700;
+    }
+    .hero-section p {
+      color: #555;
+    }
+    .hero-section .btn {
+      background-color: #004d40;
+      color: #fff;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin-top: 20px;
+    }
+    .info-section {
+      margin-top: 60px;
+    }
+    .info-section h3 {
+      font-weight: 700;
+    }
+    .info-section p {
+      color: #444;
+    }
+    .info-section .btn {
+      background-color: #004d40;
+      color: #fff;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin-top: 15px;
+    }
+    img.illustration {
+      max-width: 100%;
+      border-radius: 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .section-title h2 {
+      font-weight: 700;
+    }
+    .card-custom {
+      border-radius: 20px;
+      border: none;
+      padding: 2rem;
+      min-height: 230px;
+    }
+    .card-left {
+      background-color: #fcefdc;
+    }
+    .card-right {
+      background-color: #ffffff;
+    }
+    .btn-learn {
+      border: 1px solid #1e3932;
+      border-radius: 25px;
+      padding: 0.5rem 1.2rem;
+      font-size: 0.9rem;
+      color: #1e3932;
+      background: transparent;
+      transition: 0.3s ease;
+    }
+    .btn-learn:hover {
+      background-color: #1e3932;
+      color: #fff;
+    }
+
+     /* Wellness Coaching Card */
+    .coaching-card {
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .btn-learn {
+      border-radius: 25px;
+      padding: 0.5rem 1.5rem;
+      font-size: 0.9rem;
+      background-color: #1e3932;
+      color: #fff;
+      border: none;
+    }
+    .btn-learn:hover {
+      background-color: #162823;
+    }
+    /* Testimonials */
+    .testimonial-title {
+      margin-top: 4rem;
+      margin-bottom: 2rem;
+    }
+    .testimonial-card {
+      border-radius: 20px;
+      padding: 1.5rem;
+      border: none;
+      height: 100%;
+    }
+    .testimonial-light {
+      background-color: #fcefdc;
+    }
+    .testimonial-dark {
+      background-color: #1e3932;
+      color: #black
+    }
+    .arrow-btn {
+      border-radius: 50%;
+      border: none;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin: 0 5px;
+      background-color: #1e3932;
+      color: #fff;
+    }
+
+    /* Partner logos */
+    .partners {
+      border-bottom: 1px solid #e0e0e0;
+      padding: 1rem 0;
+      margin-bottom: 2rem;
+    }
+    .partners img {
+      max-height: 30px;
+      margin: 0 20px;
+      opacity: 0.8;
+    }
+    /* Section title */
+    .section-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .section-header h2 {
+      font-weight: 700;
+    }
+    /* Resource Cards */
+    .resource-card {
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      border: none;
+      height: 100%;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .resource-btn {
+      border-radius: 20px;
+      padding: 0.4rem 1rem;
+      font-size: 0.85rem;
+      color: #fff;
+      border: none;
+    }
+    .btn-yellow { background-color: #f7b500; }
+    .btn-green { background-color: #00a57e; }
+    .btn-pink { background-color: #f28ca0; }
+    /* Community Card */
+    .community-card {
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 2.5rem;
+      margin-top: 3rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .community-btn {
+      background-color: #1e3932;
+      border: none;
+      border-radius: 25px;
+      padding: 0.6rem 1.5rem;
+      color: #fff;
+    }
+    .community-btn:hover {
+      background-color: #162823;
+    }
+
+        .faq-section {
+      padding: 60px 0;
+    }
+    .faq-title {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .contact-section {
+      padding: 60px 0;
+      background-color: #fff;
+    }
+    .contact-card {
+      padding: 25px;
+      border-radius: 10px;
+      background: #f9f9f9;
+    }
+    footer {
+      background-color: #fff;
+      padding: 40px 0;
+      margin-top: 50px;
+    }
+    .support-box {
+      background: #004d40;
+      color: #fff;
+      border-radius: 12px;
+      padding: 30px;
+    }
+    .support-box a {
+      background: #fff;
+      color: #004d40;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
